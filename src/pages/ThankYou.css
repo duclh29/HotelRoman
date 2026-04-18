@@ -1,0 +1,105 @@
+.thankyou-shell {
+  padding: 48px 0 88px;
+}
+
+.thankyou-container {
+  display: flex;
+  justify-content: center;
+}
+
+.thankyou-card {
+  width: min(100%, 780px);
+  padding: 34px;
+  border-radius: 34px;
+  background:
+    radial-gradient(circle at top right, rgba(0, 108, 228, 0.15), transparent 28%),
+    linear-gradient(145deg, #ffffff, #f3f7ff);
+  border: 1px solid rgba(223, 227, 232, 0.92);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.thankyou-card.failed {
+  background:
+    radial-gradient(circle at top right, rgba(220, 38, 38, 0.09), transparent 28%),
+    linear-gradient(145deg, #ffffff, #fff7f7);
+}
+
+.thankyou-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.thankyou-kicker {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--primary-color);
+}
+
+.thankyou-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--surface-border);
+  color: var(--text-main);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.thankyou-icon {
+  margin: 0 auto 22px;
+}
+
+.text-success {
+  color: #10b981;
+}
+
+.text-danger {
+  color: #ef4444;
+}
+
+.thankyou-title {
+  font-size: clamp(32px, 4vw, 52px);
+  margin-bottom: 16px;
+  line-height: 1.12;
+}
+
+.thankyou-desc {
+  max-width: 620px;
+  margin: 0 auto 30px;
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.75;
+}
+
+.thankyou-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+@media (max-width: 720px) {
+  .thankyou-card {
+    padding: 24px;
+  }
+
+  .thankyou-topline,
+  .thankyou-actions {
+    flex-direction: column;
+  }
+
+  .thankyou-pill {
+    width: 100%;
+    justify-content: center;
+  }
+}
